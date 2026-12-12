@@ -9,7 +9,7 @@ const produtos = [
     id: 2,
     title: 'Camiseta Olá, mundo',
     price: 59.9,
-    image: 'https://placehold.co/300x300?text=Camiseta'
+    image: 'https://www.camisetasdeprogramador.com.br/camisetasdeprogramador/product/python-hello-world?srsltid=AY6E962BE3sAlxqp-bHJ5GndVG6ZBLoH7X5-Kk0iYKJJrP68OASZKt71'
   }
 ];
 
