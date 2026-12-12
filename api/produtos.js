@@ -3,7 +3,7 @@ const produtos = [
     id: 1,
     title: 'Caneca do programador',
     price: 39.9,
-    image: 'https://placehold.co/300x300?text=Caneca'
+    image: 'https://www.artgeek.com.br/caneca-rotina-programador-black'
   },
   {
     id: 2,
