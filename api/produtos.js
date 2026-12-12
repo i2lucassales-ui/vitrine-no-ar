@@ -3,7 +3,7 @@ const produto = {
   title: 'Caneca do programador',
   price: 39.9,
   image: 'https://placehold.co/300x300?text=Caneca'
-},
+};
 
 const produto2 = {
   id: 2,
