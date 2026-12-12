@@ -3,8 +3,15 @@ const produto = {
   title: 'Caneca do programador',
   price: 39.9,
   image: 'https://placehold.co/300x300?text=Caneca'
+},
+
+const produto2 = {
+  id: 2,
+  title: 'Camiseta do programador',
+  price: 59.9,
+  image: 'https://placehold.co/300x300?text=Camiseta'
 };
 
 export function GET() {
-  return Response.json(produto);
+  return Response.json([produto, produto2]);
 }
